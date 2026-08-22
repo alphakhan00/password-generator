@@ -1,43 +1,43 @@
-00  Python Password Generator
+# Password Generator
 
-A Python-based password generator developed as a practical programming project.it can generate poerful and complex password for you and you can change the password if you do not like it.
+A Python-based password generator created as a practical project to practice Python programming, input validation, loops, conditional statements, strings, and random character selection.
 
- 01   Overview
+## Overview
 
-This project generates random passwords based on the length and character options selected by the user.
+This program allows the user to create a password by choosing:
 
-02`  Features
-
-- Password length selection
-- Input validation
-- Uppercase and lowercase letters
+- Password length
+- Uppercase letters
+- Lowercase letters
 - Numbers
 - Special characters
-- Random password generation
-- Option to generate another password
 
-03  Technologies Used
+The program validates user input and generates a password based on the selected character types.
 
-- Python
+## Features
+
+- Custom password length
+- Uppercase letter selection
+- Lowercase letter selection
+- Number selection
+- Special character selection
+- Input validation
+- Password regeneration
+- Simple command-line interface
+
+## Technologies Used
+
+- Python 3
 - `random` module
-- Strings
 - Loops
 - Conditional statements
-- Functions
-- Input validation
+- Strings
+- Exception handling
+- User input
 
-04 What I Learned
+## How to Run
 
-Through this project, I practiced:
+### 1. Clone the repository
 
-- Working with user input
-- Input validation
-- Using loops
-- Using conditional statements
-- Working with strings
-- Using Python's `random` module
-- Building a complete menu-driven program
-
-05 Purpose
-
-This project was developed to strengthen my Python programming skills and apply concepts such as input validation, loops, conditional statements, and random selection in a practical project.
+```bash
+git clone YOUR_REPOSITORY_LINK
