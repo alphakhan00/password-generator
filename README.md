@@ -40,4 +40,4 @@ The program validates user input and generates a password based on the selected 
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_REPOSITORY_LINK
+git clone https://github.com/alphakhan00/password-generator.git
