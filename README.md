@@ -1,74 +1,106 @@
-Password Generator
+<h1 align="center">🔐 PASSWORD GENERATOR</h1>
 
-Create strong, secure passwords in seconds using Python.
+<h2 align="center">Create strong, secure passwords in seconds</h2>
 
-!Python !Module !Interface !Status
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.x-blue?logo=python&logoColor=white&style=for-the-badge" alt="Python 3">
+  <img src="https://img.shields.io/badge/Module-secrets-green?style=for-the-badge" alt="secrets module">
+  <img src="https://img.shields.io/badge/Interface-CLI-black?style=for-the-badge" alt="Command line">
+  <img src="https://img.shields.io/badge/Status-Complete-success?style=for-the-badge" alt="Status">
+</p>
 
-Overview
+<p align="center">
+  <img src="YOUR-SCREENSHOT-NAME.png" alt="Password Generator running in the terminal" width="700">
+</p>
 
-Weak passwords can make online accounts vulnerable to attacks.
+---
 
-This project allows users to generate random passwords by choosing their preferred password length and character types.
+<h1 align="center">📌 OVERVIEW</h1>
 
-It uses Python's built-in secrets module, which is designed for generating cryptographically strong random values and is suitable for security-sensitive applications.
+<h3 align="center">Weak passwords are one of the most common causes of hacked accounts.</h3>
 
-I built this project as part of my Python learning journey, focusing on functions, loops, input validation, and secure random password generation.
+This project lets you build a strong password in seconds, choosing exactly which character types to include. It uses Python's **`secrets`** module, which is designed for security-sensitive random choices, instead of the ordinary `random` module.
 
-Features
-Custom password length.
-Option to include uppercase letters (A-Z).
-Option to include lowercase letters (a-z).
-Option to include numbers (0-9).
-Option to include special characters.
-Secure random selection using Python's secrets module.
-Input validation for password length.
-Input validation for Y/N responses.
-Requires at least one character type to be selected.
-Generate multiple passwords in one session.
-How It Works
-The program starts and welcomes the user.
-The user enters the desired password length.
-The program validates the entered length.
-The user chooses which character types to include.
-The program validates each response.
-A character pool is created using the selected character types.
-The program checks that at least one character type is selected.
-The secrets.choice() function randomly selects characters from the pool.
-The generated password is displayed.
-The user can choose to generate another password or exit.
-Technologies Used
-Technology	Purpose
-Python 3	Main programming language
-secrets module	Secure random character selection
-string module	Provides letters, digits, and special characters
-Functions	Organise code into reusable sections
-Loops	Repeat input prompts and password generation
-Conditional statements	Handle character selection and validation
-try / except	Handle invalid numerical input
-How to Run
-Step 1: Clone the Repository
-bash
+I built it as a practical project while learning Python, with a focus on clean functions, input validation and secure randomness.
+
+---
+
+<h1 align="center">✨ FEATURES</h1>
+
+<h3>
+
+- 🔢 Custom password length
+- 🔠 Choose uppercase letters
+- 🔡 Choose lowercase letters
+- 🔟 Choose numbers
+- 🔣 Choose special characters
+- 🛡️ Secure random selection with `secrets`
+- ✅ Input validation: wrong input is rejected and asked again
+- 🔁 Generate as many passwords as you like in one run
+
+</h3>
+
+---
+
+<h1 align="center">⚙️ HOW IT WORKS</h1>
+
+```mermaid
+flowchart TD
+    A[Start] --> B[Enter password length]
+    B -->|Not a number or 0 or less| B
+    B --> C[Choose character types: Y/N]
+    C -->|Invalid answer| C
+    C --> D{At least one type chosen?}
+    D -->|No| B
+    D -->|Yes| E[Build the character pool]
+    E --> F[Pick each character with secrets]
+    F --> G[Show the password]
+    G --> H{Generate another?}
+    H -->|Y| B
+    H -->|N| I[End]
+```
+
+---
+
+<h1 align="center">🧰 TECHNOLOGIES USED</h1>
+
+| Technology | Purpose |
+|---|---|
+| **Python 3** | Main language |
+| **`secrets` module** | Secure random character selection |
+| **`string` module** | Ready-made letter, digit and symbol sets |
+| **Functions and loops** | Clean, reusable structure |
+| **`try / except`** | Handling wrong input |
+
+---
+
+<h1 align="center">🚀 HOW TO RUN</h1>
+
+<h3>Step 1: Clone the repository</h3>
+
+```bash
 git clone https://github.com/alphakhan00/password-generator.git
+```
 
-Step 2: Open the Project Folder
-bash
+<h3>Step 2: Open the folder</h3>
+
+```bash
 cd password-generator
+```
 
-Step 3: Run the Program
-bash
+<h3>Step 3: Run the program</h3>
+
+```bash
 python main.py
+```
 
+> You need Python 3 installed. On some systems use `python3 main.py`.
 
-On some systems, use:
+---
 
-bash
-python3 main.py
+<h1 align="center">💻 EXAMPLE</h1>
 
-Requirements
-Python 3 installed on your system.
-No additional third-party packages are required.
-Example Output
-text
+```text
 ==================================
        PASSWORD GENERATOR
 ==================================
@@ -84,32 +116,45 @@ Do you want special characters? (Y/N): Y
 Password generated successfully!
 Generated Password:
 
-(your randomly generated password appears here)
+(your random password appears here)
 
 ==================================
 Would you like to generate another password? (Y/N): N
 Thank you for using Password Generator!
+```
 
-What I Learned
-Organising Python programs using functions.
-Using loops for repeated user input.
-Validating user input with conditional statements.
-Handling invalid input using try / except.
-Understanding why secrets is more suitable than random for password generation.
-Using Python's built-in string module.
-Building a character pool based on user preferences.
-Generating random passwords using secrets.choice().
-Future Improvements
-Ensure every selected character type appears at least once.
-Add an option to copy passwords to the clipboard.
-Add a password strength indicator.
-Develop a simple graphical user interface (GUI).
-Author
+---
 
+<h1 align="center">📚 WHAT I LEARNED</h1>
 
+<h3>
 
-Computer Science student interested in cybersecurity.
+- Organising a program into small functions
+- Validating user input with loops and `try / except`
+- Why `secrets` is the right choice for passwords, not `random`
+- Building a character pool and selecting from it safely
 
-GitHub: @alphakhan00
+</h3>
 
-If you find this project useful, please consider giving it a star!
+---
+
+<h1 align="center">🔮 FUTURE IMPROVEMENTS</h1>
+
+- [ ] Make sure every selected character type appears at least once
+- [ ] Copy the password to the clipboard
+- [ ] Show a password strength indicator
+- [ ] Add a simple graphical interface
+
+---
+
+<h1 align="center">👤 AUTHOR</h1>
+
+<h2 align="center">Alpha</h2>
+
+<p align="center">Computer Science student, interested in cybersecurity.</p>
+
+<p align="center">GitHub: <a href="https://github.com/alphakhan00">@alphakhan00</a></p>
+
+---
+
+<p align="center"><b>⭐ If you found this project useful, give it a star!</b></p>
