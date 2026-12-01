@@ -106,7 +106,7 @@ Add a password strength indicator.
 Develop a simple graphical user interface (GUI).
 Author
 
-Muhammad Arshad
+
 
 Computer Science student interested in cybersecurity.
 
